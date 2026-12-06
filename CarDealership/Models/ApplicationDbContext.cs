@@ -42,6 +42,11 @@ namespace CarDealership.Models
                 entity.HasOne(ol => ol.Part)
                     .WithMany(p => p.OrderLines)
                     .HasForeignKey(ol => ol.PartsID);
+
+                modelBuilder.Entity<Admin>()
+                    .HasOne(a => a.UserAccount)
+                    .WithOne(u => u.Admin)
+                    .HasForeignKey<Admin>(a => a.AccountID);
             });
         }
     }
