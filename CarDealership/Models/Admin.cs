@@ -8,5 +8,5 @@ public class Admin
     public int AdminID { get; set; }
     public int AccountID { get; set; }
 
-    public UserAccount UserAccount { get; set; }
+    public UserAccount? UserAccount { get; set; }
 }

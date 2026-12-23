@@ -10,10 +10,10 @@ public class Appointment
     public int TechnicianID { get; set; }
     public int VehicleID { get; set; }
     public DateTime Date { get; set; }
-    [MaxLength(50)] public string Type { get; set; }
-    [MaxLength(50)] public string Status { get; set; }
+    [MaxLength(50)] public string Type { get; set; } = string.Empty;
+    [MaxLength(50)] public string Status { get; set; } = string.Empty;
 
-    public Customer Customer { get; set; }
-    public Technician Technician { get; set; }
-    public Vehicle Vehicle { get; set; }
+    public Customer? Customer { get; set; }
+    public Technician? Technician { get; set; }
+    public Vehicle? Vehicle { get; set; }
 }

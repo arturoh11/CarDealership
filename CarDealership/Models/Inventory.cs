@@ -6,8 +6,8 @@ public class Inventory
 {
     [Key, ForeignKey("Vehicle")]
     public int VehicleID { get; set; }
-    [MaxLength(50)] public string Location { get; set; }
-    [MaxLength(50)] public string Status { get; set; }
+    [MaxLength(50)] public string Location { get; set; } = string.Empty;
+    [MaxLength(50)] public string Status { get; set; } = string.Empty;
 
-    public Vehicle Vehicle { get; set; }
+    public Vehicle? Vehicle { get; set; }
 }

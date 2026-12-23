@@ -11,9 +11,9 @@ public class Sale
     public int SalespersonID { get; set; }
     public DateTime Date { get; set; }
     [Column(TypeName = "decimal(10,2)")] public decimal Price { get; set; }
-    [MaxLength(25)] public string PaymentMethod { get; set; }
+    [MaxLength(25)] public string PaymentMethod { get; set; } = string.Empty;
 
-    public Vehicle Vehicle { get; set; }
-    public Customer Customer { get; set; }
-    public Salesperson Salesperson { get; set; }
+    public Vehicle? Vehicle { get; set; }
+    public Customer? Customer { get; set; }
+    public Salesperson? Salesperson { get; set; }
 }

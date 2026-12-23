@@ -10,7 +10,7 @@ public class Order
     public int CustomerID { get; set; }
     public DateTime OrderDate { get; set; }
 
-    public Technician Technician { get; set; }
-    public Customer Customer { get; set; }
-    public ICollection<OrderLine> OrderLines { get; set; }
+    public Technician? Technician { get; set; }
+    public Customer? Customer { get; set; }
+    public ICollection<OrderLine> OrderLines { get; set; } = new List<OrderLine>();
 }
